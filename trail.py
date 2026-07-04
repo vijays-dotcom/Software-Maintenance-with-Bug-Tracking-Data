@@ -10,3 +10,8 @@ for i in v:
         print(f"{i} is even")
     else:
         print(f"{i} is odd")
+
+
+
+
+#vijay
